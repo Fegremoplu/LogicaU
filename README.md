@@ -2,7 +2,7 @@
 
 App web para practicar **lógica proposicional, álgebra booleana, circuitos, conjuntos y mapas de Karnaugh**. Pensada para estudiantes universitarios y diseñada para usarse cómodamente desde el celular.
 
-🔗 **Pruébala aquí:** https://Fegremoplu.github.io/logicaU/
+🔗 **Pruébala aquí:** https://fegremoplu.github.io/LogicaU/
 
 ## Qué incluye
 
