@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap" rel="stylesheet"><title>LógicaU</title>
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap" rel="stylesheet"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#7c3aed"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LógicaU"><title>LógicaU</title>
 <style>
 :root{--bg:#f6f7fb;--card:#fff;--tx:#1b1f2a;--mu:#667085;--ac:#4f46e5;--ok:#15803d;--bad:#b91c1c;--bd:#dde1ea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#12141b;--card:#1c2030;--tx:#e8eaf2;--mu:#9aa1b5;--ac:#818cf8;--ok:#4ade80;--bad:#f87171;--bd:#2c3248}}
@@ -146,4 +146,4 @@ const TABS=[['📊','Tablas'],['⚖️','Leyes'],['🔌','Circuitos'],['🔵','C
 function show(i){document.querySelectorAll('section').forEach((s,k)=>s.hidden=k!=i);document.querySelectorAll('nav button').forEach((b,k)=>b.classList.toggle('on',k==i))}
 TABS.forEach((t,i)=>{const b=document.createElement('button');b.innerHTML='<span>'+t[0]+'</span>'+t[1];b.onclick=()=>show(i);$('#nav').appendChild(b)});
 show(0);run1();run3();run4();run2();nq();run5();newEx();
-</script></body></html>
+</script><script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script></body></html>
